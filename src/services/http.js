@@ -1,6 +1,6 @@
 import axios from "axios";
 // export const BaseUrl = "http://137.184.199.153:4030";
-export const BaseUrl = "https://apidairy.paisaexch.com";
+export const BaseUrl = "https://apidairy.clubosg.com";
 
 const APICall = async (endpoint, method, data, headers) => {
   const options = {
